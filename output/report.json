@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T05:41:22.302Z",
-  "durationSec": 130,
+  "generatedAt": "2026-11-30T18:02:32.897Z",
+  "durationSec": 124,
   "sources": [
     {
       "name": "iptv-org体育",
@@ -16,9 +16,9 @@
   "totals": {
     "rawRecords": 767,
     "uniqueChannels": 759,
-    "keptChannels": 462,
+    "keptChannels": 440,
     "probedUrls": 759,
-    "aliveUrls": 462
+    "aliveUrls": 440
   },
   "skippedProbe": 0
 }
