@@ -1,24 +1,24 @@
 {
-  "generatedAt": "2026-12-01T13:39:34.543Z",
-  "durationSec": 132,
+  "generatedAt": "2026-12-02T14:48:05.771Z",
+  "durationSec": 140,
   "sources": [
     {
       "name": "iptv-org体育",
       "ok": true,
-      "channels": 538
+      "channels": 519
     },
     {
       "name": "iptv-org中文",
       "ok": true,
-      "channels": 231
+      "channels": 233
     }
   ],
   "totals": {
-    "rawRecords": 769,
-    "uniqueChannels": 761,
-    "keptChannels": 439,
-    "probedUrls": 761,
-    "aliveUrls": 439
+    "rawRecords": 752,
+    "uniqueChannels": 744,
+    "keptChannels": 426,
+    "probedUrls": 744,
+    "aliveUrls": 426
   },
   "skippedProbe": 0
 }
