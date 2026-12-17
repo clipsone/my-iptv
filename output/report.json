@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T04:16:04.522Z",
+  "generatedAt": "2026-12-17T12:15:06.419Z",
   "durationSec": 123,
   "sources": [
     {
@@ -16,9 +16,9 @@
   "totals": {
     "rawRecords": 774,
     "uniqueChannels": 766,
-    "keptChannels": 461,
+    "keptChannels": 455,
     "probedUrls": 766,
-    "aliveUrls": 461
+    "aliveUrls": 455
   },
   "skippedProbe": 0
 }
